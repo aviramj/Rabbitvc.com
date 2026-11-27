@@ -603,8 +603,8 @@ DR_PROSE = [('h', 'Why the desert'),
   'they are about to face. That compounding is what we are investing in.')]
 
 OFFICES = [('Silicon Valley',
-  'https://www.google.com/maps/search/?api=1&amp;query=5+Bay+Tree+Ln%2C+Los+Altos%2C+CA',
-  ['5 Bay Tree Ln', 'Los Altos, CA']),
+  'https://www.google.com/maps/search/?api=1&amp;query=20+Park+Rd%2C+Suite+G%2C+Burlingame%2C+CA+94010',
+  ['20 Park Rd, Suite G', 'Burlingame, CA 94010']),
  ('Seoul',
   'https://www.google.com/maps/search/?api=1&amp;query=172+Yeoksam-ro%2C+Gangnam-gu%2C+Seoul',
   ['172 Yeoksam-ro', 'Gangnam-gu']),
