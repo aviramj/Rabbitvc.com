@@ -263,7 +263,18 @@ PORTFOLIO = [{'desc': 'Hyperlocal hiring platform for local shops and SMBs',
   'name': 'Persona',
   'style': 'max-height:30px'}]
 
-NEWS = [{'date': 'Nov 7, 2026',
+NEWS = [{'date': 'Nov 18, 2026',
+  'desc': 'General Partners MJ (Min Jung) Kang and Aviram Jenik spent Cyber Week TLV 2026 at Tel Aviv '
+          'University. At the Israel Export Institute they met early-stage founders from 8200, the Navy '
+          'and enterprise security leadership, building in agentic security, forensics, supply chain '
+          'protection and maritime defense. On the main stage, Check Point CTO Jonathan Zanger spoke on '
+          'how AI agents are changing enterprise security risk, and the week closed at the Cyber Week '
+          'Fireside Chat hosted by YL Ventures, Squared Circle Ventures and ClearSky.',
+  'href': 'https://www.linkedin.com/feed/update/urn:li:activity:7528922295466229762',
+  'img': 'news-images/20261118-cyber-week-tlv-2026.jpg',
+  'kind': 'Event',
+  'title': 'Cyber Week TLV 2026, Tel Aviv University'},
+ {'date': 'Nov 7, 2026',
   'desc': 'Rabbit Ventures invested in dodoisland AI, whose dodo Sage gives every SAP customer a team of '
           'AI consultants. It connects directly to the SAP system a company already runs, analyzes live '
           'business data, builds and deploys working SAP applications, and forecasts what comes next, with '
