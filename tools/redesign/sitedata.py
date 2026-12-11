@@ -263,7 +263,19 @@ PORTFOLIO = [{'desc': 'Hyperlocal hiring platform for local shops and SMBs',
   'name': 'Persona',
   'style': 'max-height:30px'}]
 
-NEWS = [{'date': 'Nov 18, 2026',
+NEWS = [{'date': 'Dec 7, 2026',
+  'desc': 'General Partners MJ (Min Jung) Kang and Aviram Jenik joined the 2026 SCALEUP TIPS Summit as '
+          'judges and panelists, hosted by the Ministry of SMEs and Startups, TIPA, the Korean Venture '
+          'Capital Association and Korea Venture Investment Corporation. At the Global IR session, '
+          'investors from Singapore, the UK, Japan, Vietnam and the US joined around 70 Korean VCs to hear '
+          'ten SCALEUP TIPS companies pitch, from semiconductor IP and liquid hydrogen-powered drones to '
+          'physical AI data, oncology and climate tech, and gave feedback on each company’s global '
+          'readiness.',
+  'href': 'https://www.linkedin.com/feed/update/urn:li:activity:7535796325699928064',
+  'img': 'news-images/20261207-2026-scaleup-tips-summit.jpg',
+  'kind': 'Event',
+  'title': '2026 SCALEUP TIPS Summit'},
+ {'date': 'Nov 18, 2026',
   'desc': 'General Partners MJ (Min Jung) Kang and Aviram Jenik spent Cyber Week TLV 2026 at Tel Aviv '
           'University. At the Israel Export Institute they met early-stage founders from 8200, the Navy '
           'and enterprise security leadership, building in agentic security, forensics, supply chain '
